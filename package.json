@@ -1,0 +1,12 @@
+{
+  "name": "edge-pga",
+  "version": "1.0.0",
+  "type": "module",
+  "private": false,
+  "description": "PGA player prop projection model with isotonic calibration",
+  "scripts": {
+    "predict": "node src/predict.js"
+  },
+  "license": "MIT",
+  "author": "Shaurya Singh"
+}
